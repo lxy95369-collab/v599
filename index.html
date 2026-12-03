@@ -1,13 +1,138 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>v599</title>
+    <meta name="description" content="박사과정에서 학업과 창업을 경험한 이흔월의 이야기" />
+    <meta name="theme-color" content="#f9f6f1" />
+    <title>이흔월 | 작은 시작, 새로운 가능성</title>
   </head>
   <body>
-    <div id="app"></div>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="#top"><span class="spark" aria-hidden="true">✧</span> 이흔월</a>
+        <nav aria-label="주요 메뉴">
+          <a href="#about">나의 이야기</a>
+          <a href="#atelier">창업 이야기</a>
+          <a href="#designs">제품 디자인</a>
+        </nav>
+        <a class="contact-link" href="#contact">연락처 <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true"></div>
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <div class="hero-name"><span aria-hidden="true"></span> 이흔월</div>
+            <h1 id="hero-title">작은 시작,<br />새로운 가능성</h1>
+            <p>박사과정에 재학하며 학업과 창업을 병행한<br class="desktop-break" /> 이흔월입니다.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#about">나의 이야기 <span aria-hidden="true">↘</span></a>
+              <a class="button secondary" href="#atelier">창업 이야기 <span aria-hidden="true">↘</span></a>
+            </div>
+          </div>
+          <a class="scroll-link" href="#about" aria-label="나의 이야기로 스크롤"><span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="section wrap split" id="about" data-reveal aria-labelledby="about-title">
+        <div>
+          <span class="section-mark" aria-hidden="true">✧</span>
+          <h2 id="about-title">나의 이야기</h2>
+        </div>
+        <div class="prose">
+          <p>저는 학문적 질문을 깊이 파고드는 일과, 머릿속의 아이디어를 손에 잡히는 형태로 만드는 일에 관심이 있습니다.</p>
+          <p>박사과정에서 탐구를 이어가며, 파트너와 함께 작은 온라인 공방을 시작했습니다. 익숙한 일상 속에서 새로운 가능성을 발견하면, 작게라도 직접 시도해 보려 합니다.</p>
+        </div>
+      </section>
+
+      <section class="atelier section" id="atelier" data-reveal aria-labelledby="atelier-title">
+        <div class="wrap atelier-layout">
+          <div class="atelier-copy">
+            <span class="section-mark" aria-hidden="true">✧</span>
+            <h2 id="atelier-title">나의 첫 창업</h2>
+            <div class="prose">
+              <p>파트너와 함께 천연 원석 팔찌를 디자인하고 제작하는 소규모 온라인 공방을 운영했습니다. SNS에서 팔찌를 소개해 고객을 만나고 온라인으로 판매했습니다.</p>
+              <p class="status">현재는 두 사람의 일정이 바빠 공방 운영을 잠시 쉬고 있습니다.</p>
+            </div>
+          </div>
+          <img class="atelier-photo atelier-photo-left" src="/src/assets/bracelet-rose.webp" alt="" width="724" height="724" loading="lazy" />
+          <img class="atelier-photo atelier-photo-right" src="/src/assets/bracelet-crystal.webp" alt="" width="724" height="724" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="section wrap" id="partnership" data-reveal aria-labelledby="partnership-title">
+        <h2 id="partnership-title">파트너십과 역할 분담</h2>
+        <div class="roles">
+          <article class="role">
+            <span class="role-icon" aria-hidden="true">◇</span>
+            <h3>이흔월</h3>
+            <p>제품 디자인, 콘셉트 기획, 아이디어 개발</p>
+          </article>
+          <article class="role">
+            <span class="role-icon" aria-hidden="true">◈</span>
+            <h3>파트너</h3>
+            <p>제품 제작, SNS 운영, 고객 응대, 판매, 포장 및 배송</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="designs section" id="designs" data-reveal aria-labelledby="designs-title">
+        <div class="wrap">
+          <h2 id="designs-title">제품 및 디자인</h2>
+          <p class="section-note">카드의 이미지는 제품 사진을 위한 예시입니다.</p>
+          <!-- 각 카드의 이미지 경로, 대체 텍스트, 제품 이름과 디자인 콘셉트를 교체하세요. -->
+          <div class="product-grid">
+            <article class="product">
+              <img src="/src/assets/bracelet-lavender.webp" alt="라벤더빛 원석 팔찌 예시" width="724" height="724" loading="lazy" />
+              <div class="product-copy"><h3>[제품 이름 1]</h3><p>[디자인 콘셉트 1]</p></div>
+            </article>
+            <article class="product">
+              <img src="/src/assets/bracelet-rose.webp" alt="연분홍 원석 팔찌 예시" width="724" height="724" loading="lazy" />
+              <div class="product-copy"><h3>[제품 이름 2]</h3><p>[디자인 콘셉트 2]</p></div>
+            </article>
+            <article class="product">
+              <img src="/src/assets/bracelet-crystal.webp" alt="투명한 원석 팔찌 예시" width="724" height="724" loading="lazy" />
+              <div class="product-copy"><h3>[제품 이름 3]</h3><p>[디자인 콘셉트 3]</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section wrap split" id="philosophy" data-reveal aria-labelledby="philosophy-title">
+        <div>
+          <span class="section-mark" aria-hidden="true">✧</span>
+          <h2 id="philosophy-title">나의 창업 철학</h2>
+        </div>
+        <ul class="principles">
+          <li>작은 시작도 의미 있는 도전이다.</li>
+          <li>첫 창업이 반드시 성공해야 하는 것은 아니다.</li>
+          <li>실패와 시행착오 역시 배움과 성장의 과정이다.</li>
+          <li>잠시 멈추더라도 새로운 가능성은 열려 있다.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="wrap">
+        <div class="footer-main">
+          <h2>연락처</h2>
+          <!-- 실제 정보를 받으면 이메일은 mailto 링크로, SNS는 계정 링크로 교체하세요. -->
+          <dl class="contact-details">
+            <div><dt>이메일</dt><dd>[이메일]</dd></div>
+            <div><dt>SNS</dt><dd>[계정 및 링크]</dd></div>
+          </dl>
+        </div>
+        <div class="footer-end">
+          <a class="wordmark" href="#top"><span class="spark" aria-hidden="true">✧</span> 이흔월</a>
+          <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </footer>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
